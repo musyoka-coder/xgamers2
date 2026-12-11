@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080b12">
+<meta name="description" content="XGAMERtechnologies — custom gaming PCs, components, games and expert support.">
+<title>XGAMERtechnologies — Built for the Next Level</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#080b12;--panel:#111a26;--line:#29384b;--muted:#94a3b8;--lime:#c6ff3d;--cyan:#42d9ff;--max:1200px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#f5f7fb;font-family:"DM Sans",sans-serif}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+.announcement{background:var(--lime);color:#0a0e12;text-align:center;padding:9px;font-size:10px;font-weight:900;letter-spacing:.16em;text-transform:uppercase}
+.topbar{background:#090d15;border-bottom:1px solid #1b2634;position:sticky;top:0;z-index:10}
+.top-inner{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:10px;font:900 24px "Barlow Condensed";letter-spacing:.03em}
+.brand-mark{width:35px;height:35px;display:grid;place-items:center;background:var(--lime);color:#080b12;font-size:23px}
+.brand span:last-child span{color:var(--lime)}
+nav{display:flex;gap:26px;color:#b6c2d2;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.1em}
+nav a:hover{color:var(--lime)}.nav-actions{display:flex;gap:10px}.icon{width:40px;height:40px;border:1px solid var(--line);background:none;color:white;position:relative}
+.count{position:absolute;right:-6px;top:-6px;border-radius:50%;background:var(--lime);color:#090d15;width:17px;height:17px;font-size:10px;display:grid;place-items:center}.menu{display:none}
+.hero{min-height:630px;display:flex;align-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 80% 40%,#183344,#080b12 60%)}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#080b12 3%,#080b12e8 38%,#080b1240),url('https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=1800&q=85') center/cover;opacity:.8}
+.hero-content{position:relative;padding:90px 0;max-width:670px}.eyebrow{color:var(--lime);font-size:10px;font-weight:900;letter-spacing:.2em;text-transform:uppercase}
+.eyebrow:before{content:"";display:inline-block;width:25px;height:2px;background:var(--lime);vertical-align:middle;margin-right:10px}
+h1,h2,h3{font-family:"Barlow Condensed";text-transform:uppercase}h1{font-size:clamp(65px,9vw,112px);line-height:.84;margin:22px 0;letter-spacing:-.02em}
+.outline{color:transparent;-webkit-text-stroke:1.5px white}.hero p{max-width:470px;color:#b2c0d0;font-size:14px;line-height:1.8}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;gap:18px;padding:15px 21px;background:var(--lime);border:1px solid var(--lime);color:#0b1014;font-size:10px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;transition:.2s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 32px #c6ff3d30}.btn.ghost{background:transparent;color:white;border-color:#526276}
+.stats{display:flex;gap:32px;margin-top:55px}.stats strong{display:block;font:700 29px "Barlow Condensed"}.stats small{color:#8999aa;font-size:9px;text-transform:uppercase;letter-spacing:.13em}
+.ticker{overflow:hidden;background:#0d131d;border-block:1px solid #202c3b}.ticker div{padding:16px 0;white-space:nowrap;font:700 16px "Barlow Condensed";letter-spacing:.14em;color:#9aa8b8;word-spacing:30px}.ticker b{color:var(--lime)}
+section{padding:92px 0}.head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:32px}.head h2{font-size:clamp(42px,5vw,64px);line-height:.9;margin:12px 0 0}.head p{max-width:380px;color:var(--muted);font-size:12px;line-height:1.8;margin:0}
+.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.category{height:235px;position:relative;overflow:hidden;border:1px solid var(--line);background:#172333}
+.category img{width:100%;height:100%;object-fit:cover;opacity:.65;transition:.4s}.category:hover img{transform:scale(1.07);opacity:.9}.category:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#080b12,transparent 75%)}
+.catcopy{position:absolute;z-index:1;bottom:17px;left:18px}.catcopy small{color:var(--lime);font-size:9px;letter-spacing:.15em}.catcopy h3{font-size:25px;margin:5px 0}.catcopy span{font-size:10px;color:#c4d0dc}
+.build{padding-top:0}.build-card{min-height:370px;position:relative;display:flex;align-items:center;overflow:hidden;background:#111c28;border:1px solid #2b3c4e}
+.build-card:after{content:"";position:absolute;inset:0 0 0 35%;background:linear-gradient(90deg,#111c28,transparent 75%),url('https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1200&q=85') center/cover}
+.build-copy{position:relative;z-index:1;padding:50px;max-width:620px}.build-copy h2{font-size:clamp(48px,6vw,75px);line-height:.87;margin:18px 0}.build-copy p{max-width:420px;color:#aab8c7;font-size:12px;line-height:1.8}
+.products{background:#0c121c;border-block:1px solid #1d2938}.filters{display:flex;gap:7px;flex-wrap:wrap}.filter{padding:9px 13px;background:none;border:1px solid #304052;color:#9eacbc;font-size:9px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.filter.active,.filter:hover{background:var(--lime);color:#09100a;border-color:var(--lime)}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
+.product{background:#121a26;border:1px solid #263345;transition:.2s}.product:hover{transform:translateY(-5px);border-color:#8da84c}.product-img{height:195px;position:relative;background:#1a2634;overflow:hidden}
+.product-img img{width:100%;height:100%;object-fit:cover;transition:.4s}.product:hover img{transform:scale(1.06)}.tag{position:absolute;top:12px;left:12px;background:var(--lime);color:#09100a;padding:6px 8px;font-size:8px;font-weight:900}
+.info{padding:15px}.info small{color:var(--lime);font-size:9px;text-transform:uppercase;letter-spacing:.14em}.info h3{font:700 15px "DM Sans";text-transform:none;min-height:38px;margin:8px 0 12px}
+.price-row{display:flex;align-items:center;justify-content:space-between;border-top:1px solid #293648;padding-top:12px}.price{font:700 22px "Barlow Condensed"}.add{width:34px;height:34px;border:1px solid #526276;background:none;color:white;font-size:18px}.add:hover{background:var(--lime);color:#080b12}.note{color:#75859a;font-size:10px;margin-top:18px}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.service{padding:27px;background:var(--panel);border:1px solid var(--line);min-height:195px}.service small{color:var(--lime);font:700 13px "Barlow Condensed"}.service h3{font-size:26px;margin:18px 0 8px}.service p{font-size:11px;color:var(--muted);line-height:1.8}
+.cta{background:var(--lime);color:#0a0f12;padding:60px 0}.cta-inner{display:flex;justify-content:space-between;align-items:center;gap:28px}.cta h2{font-size:clamp(40px,5vw,58px);line-height:.9;margin:0}.cta p{max-width:390px;font-size:12px;line-height:1.8}.cta .btn{background:#0b1118;color:var(--lime);border-color:#0b1118;white-space:nowrap}
+.footer{background:#070a10;padding:58px 0 22px}.footgrid{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:30px;padding-bottom:38px}.footer p,.footer a{font-size:10px;line-height:2;color:#8291a3}.footer h4{font-size:10px;letter-spacing:.15em;text-transform:uppercase}.footer a{display:block}.footer a:hover{color:var(--lime)}
+.copyright{border-top:1px solid #1c2734;padding-top:18px;display:flex;justify-content:space-between;color:#657487;font-size:9px}
+.overlay{position:fixed;inset:0;background:#0009;z-index:20;opacity:0;pointer-events:none;transition:.25s}.overlay.show{opacity:1;pointer-events:auto}
+.drawer{position:fixed;right:0;top:0;height:100vh;width:min(400px,100%);z-index:21;background:#0d141f;border-left:1px solid #304052;padding:25px;transform:translateX(105%);transition:.3s}.drawer.open{transform:none}
+.drawer-head{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:15px}.drawer h3{font-size:27px;margin:0}.close{background:none;border:1px solid var(--line);color:white;width:34px;height:34px}
+.cart-items{padding:15px 0;max-height:55vh;overflow:auto;font-size:11px}.cart-line{display:flex;justify-content:space-between;border-bottom:1px solid #263345;padding:12px 0}
+.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,15px);background:var(--lime);color:#08100a;padding:12px 18px;font-size:10px;font-weight:900;opacity:0;transition:.2s;z-index:30}.toast.show{opacity:1;transform:translate(-50%,0)}
+.reveal{opacity:0;transform:translateY(18px);transition:.6s}.reveal.visible{opacity:1;transform:none}
+@media(max-width:900px){nav{gap:13px;font-size:9px}.categories,.grid{grid-template-columns:repeat(2,1fr)}.footgrid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){.wrap{width:calc(100% - 32px)}.top-inner{height:66px}.menu{display:block}.top-inner nav{display:none;position:absolute;top:66px;left:0;right:0;padding:22px;background:#0b111b;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.top-inner nav.open{display:flex}.brand{font-size:20px}.hero{min-height:620px}.hero-content{padding:75px 0}.stats{gap:17px}.stats strong{font-size:24px}.head{align-items:flex-start;flex-direction:column}.categories{gap:9px}.category{height:185px}.catcopy{left:12px;bottom:12px}.catcopy h3{font-size:21px}.build-card:after{inset:0;opacity:.45}.build-copy{padding:32px 22px}.grid{gap:9px}.product-img{height:145px}.info{padding:11px}.info h3{font-size:12px}.services{grid-template-columns:1fr}.cta-inner{align-items:flex-start;flex-direction:column}.footgrid{grid-template-columns:1fr 1fr;gap:22px}.copyright{flex-direction:column;gap:8px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="announcement">Engineered for play · Built for performance · Nairobi, Kenya</div>
+<header class="topbar"><div class="wrap top-inner">
+<a class="brand" href="#"><span class="brand-mark">X</span><span>XGAMER<span>TECHNOLOGIES</span></span></a>
+<nav id="nav"><a href="#shop">Shop</a><a href="#builds">Custom PCs</a><a href="#games">Games</a><a href="#services">Services</a><a href="#contact">Contact</a></nav>
+<div class="nav-actions"><button class="icon" id="cartOpen" aria-label="Open cart">⌑<span class="count" id="count">0</span></button><button class="icon menu" id="menu" aria-label="Open menu">☰</button></div>
+</div></header>
+<main>
+<section class="hero"><div class="wrap"><div class="hero-content"><div class="eyebrow">The next level starts here</div><h1>Play beyond<br><span class="outline">limits.</span></h1>
+<p>From high-performance custom PCs to the games and gear that complete your setup. Find the hardware that turns every frame into an advantage.</p>
+<div class="actions"><a class="btn" href="#builds">Explore custom builds ↗</a><a class="btn ghost" href="#shop">Shop hardware →</a></div>
+<div class="stats"><div><strong>01—∞</strong><small>Build your way</small></div><div><strong>POWER</strong><small>Without compromise</small></div><div><strong>KE</strong><small>Based in Nairobi</small></div></div>
+</div></div></section>
+<div class="ticker"><div class="wrap"><b>✳ CUSTOM PC BUILDS</b>　 HIGH-END COMPONENTS　 <b>✳ GAMING & CREATOR GEAR</b>　 REPAIRS & TRADE-INS　 <b>✳ BUILT FOR YOUR NEXT LEVEL</b></div></div>
+<section id="games"><div class="wrap"><div class="head reveal"><div><div class="eyebrow">Find your setup</div><h2>Gear up. Game on.</h2></div><p>From the core of your machine to the final detail on your desk. Explore the categories that make your setup yours.</p></div>
+<div class="categories">
+<a class="category reveal" href="#shop"><img loading="lazy" src="https://images.unsplash.com/photo-1587202372634-32705e3bf49c?auto=format&fit=crop&w=700&q=80" alt="Gaming computer"><div class="catcopy"><small>01 / PERFORMANCE</small><h3>Gaming PCs</h3><span>Custom & refurbished ↗</span></div></a>
+<a class="category reveal" href="#shop"><img loading="lazy" src="https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=700&q=80" alt="Graphics card"><div class="catcopy"><small>02 / COMPONENTS</small><h3>PC Hardware</h3><span>Build from the inside ↗</span></div></a>
+<a class="category reveal" href="#shop"><img loading="lazy" src="https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?auto=format&fit=crop&w=700&q=80" alt="Game controller"><div class="catcopy"><small>03 / PLAY</small><h3>Games & Consoles</h3><span>Choose your universe ↗</span></div></a>
+<a class="category reveal" href="#services"><img loading="lazy" src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=700&q=80" alt="Computer workstation"><div class="catcopy"><small>04 / COMPLETE IT</small><h3>Accessories</h3><span>Make it your station ↗</span></div></a>
+</div></div></section>
+<section class="build" id="builds"><div class="wrap"><div class="build-card reveal"><div class="build-copy"><div class="eyebrow">Your vision. Your machine.</div><h2>Don't just buy a PC.<br>Build a beast.</h2><p>Choose your components, balance your performance and create a machine made for the way you play, create and work.</p><a class="btn" href="#contact">Start your build ↗</a></div></div></div></section>
+<section class="products" id="shop"><div class="wrap"><div class="head reveal"><div><div class="eyebrow">The loadout</div><h2>Featured hardware.</h2></div><div class="filters"><button class="filter active" data-filter="all">All gear</button><button class="filter" data-filter="pc">PC builds</button><button class="filter" data-filter="parts">Components</button><button class="filter" data-filter="gear">Accessories</button></div></div>
+<div class="grid">
+<article class="product reveal" data-cat="pc"><div class="product-img"><span class="tag">CUSTOM BUILD</span><img loading="lazy" src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=650&q=80" alt="RGB gaming PC"></div><div class="info"><small>Performance desktop</small><h3>Custom RGB Gaming PC</h3><div class="price-row"><span class="price">Configure</span><button class="add" data-name="Custom RGB Gaming PC" aria-label="Add gaming PC">+</button></div></div></article>
+<article class="product reveal" data-cat="parts"><div class="product-img"><span class="tag">CORE COMPONENT</span><img loading="lazy" src="https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=650&q=80" alt="Graphics card"></div><div class="info"><small>Graphics</small><h3>Dedicated GPU Upgrade</h3><div class="price-row"><span class="price">Enquire</span><button class="add" data-name="Dedicated GPU Upgrade" aria-label="Add GPU">+</button></div></div></article>
+<article class="product reveal" data-cat="gear"><div class="product-img"><span class="tag">LEVEL UP</span><img loading="lazy" src="https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?auto=format&fit=crop&w=650&q=80" alt="Game controller"></div><div class="info"><small>Controllers</small><h3>Precision Game Controller</h3><div class="price-row"><span class="price">Enquire</span><button class="add" data-name="Precision Game Controller" aria-label="Add controller">+</button></div></div></article>
+<article class="product reveal" data-cat="gear"><div class="product-img"><span class="tag">BATTLE STATION</span><img loading="lazy" src="https://images.unsplash.com/photo-1593062096033-9a26b09da705?auto=format&fit=crop&w=650&q=80" alt="Gaming accessories"></div><div class="info"><small>Desk setup</small><h3>Gaming Peripherals</h3><div class="price-row"><span class="price">Explore</span><button class="add" data-name="Gaming Peripherals" aria-label="Add peripherals">+</button></div></div></article>
+</div><p class="note">Portfolio concept: product cards and cart are demonstrative. Confirm live stock and pricing with XGAMER.</p></div></section>
+<section id="services"><div class="wrap"><div class="head reveal"><div><div class="eyebrow">More than a store</div><h2>Expertise behind<br>every upgrade.</h2></div><p>Whether you are starting fresh, upgrading an existing rig or getting back in the game, expert help makes the difference.</p></div>
+<div class="services"><article class="service reveal"><small>01 / BUILD</small><h3>Custom PC assembly</h3><p>Purpose-built gaming and high-end rendering machines, assembled around your needs and budget.</p></article><article class="service reveal"><small>02 / RESTORE</small><h3>Repairs & support</h3><p>Practical diagnostics, maintenance and repair support to help keep your hardware performing.</p></article><article class="service reveal"><small>03 / EXCHANGE</small><h3>Trade-ins</h3><p>Explore trade-in options when it is time to move on to your next machine or upgrade.</p></article></div></div></section>
+<div class="cta"><div class="wrap cta-inner"><h2>Ready to upgrade<br>your game?</h2><p>Talk to the team about custom builds, available components, games or technical support. Your next setup starts with one conversation.</p><a class="btn" href="https://wa.me/254786178372" target="_blank" rel="noopener">Talk to XGAMER ↗</a></div></div>
+</main>
+<footer class="footer" id="contact"><div class="wrap"><div class="footgrid"><div><a class="brand" href="#"><span class="brand-mark">X</span><span>XGAMER<span>TECHNOLOGIES</span></span></a><p style="max-width:270px;margin-top:15px">The home of video games and high-end computers. Hardware, games and expertise for people who push further.</p></div><div><h4>Explore</h4><a href="#shop">Shop hardware</a><a href="#builds">Custom PCs</a><a href="#games">Games & consoles</a><a href="#services">Repairs & trade-ins</a></div><div><h4>Visit us</h4><p>Shop 501, 5th Floor<br>Veteran House, Moi Avenue<br>Nairobi, Kenya</p></div><div><h4>Get in touch</h4><a href="tel:+254786178372">+254 786 178372</a><a href="tel:+254726178372">+254 726 178372</a><a href="https://www.xgamertechnologies.com/" target="_blank">Current website ↗</a></div></div><div class="copyright"><span>© 2026 XGAMERtechnologies. Independent concept redesign.</span><span>BUILT FOR THE NEXT LEVEL.</span></div></div></footer>
+<div class="overlay" id="overlay"></div><aside class="drawer" id="drawer"><div class="drawer-head"><h3>Your loadout</h3><button class="close" id="close">×</button></div><div class="cart-items" id="items">Your cart is waiting for its first upgrade.</div><div class="price-row"><b>Items</b><b id="total">0</b></div><p style="font-size:10px;color:#8190a2;line-height:1.7">Demo cart only. No payment is collected.</p><a class="btn" style="width:100%;justify-content:space-between" href="https://wa.me/254786178372" target="_blank">Enquire on WhatsApp ↗</a></aside><div class="toast" id="toast">Added to your loadout</div>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],drawer=$('#drawer'),overlay=$('#overlay');
+function openCart(){drawer.classList.add('open');overlay.classList.add('show')}
+function closeCart(){drawer.classList.remove('open');overlay.classList.remove('show')}
+$('#cartOpen').onclick=openCart;$('#close').onclick=closeCart;overlay.onclick=closeCart;
+$('#menu').onclick=()=>$('#nav').classList.toggle('open');$$('#nav a').forEach(a=>a.onclick=()=>$('#nav').classList.remove('open'));
+let cart=[];function render(){$('#count').textContent=cart.length;$('#total').textContent=cart.length;$('#items').innerHTML=cart.length?cart.map((x,i)=>'<div class="cart-line"><span>'+x+'</span><button class="close" data-i="'+i+'">×</button></div>').join(''):'Your cart is waiting for its first upgrade.';$$('[data-i]').forEach(b=>b.onclick=()=>{cart.splice(+b.dataset.i,1);render()})}
+let t;$$('.add').forEach(b=>b.onclick=()=>{cart.push(b.dataset.name);render();$('#toast').classList.add('show');clearTimeout(t);t=setTimeout(()=>$('#toast').classList.remove('show'),1600)});
+$$('.filter').forEach(b=>b.onclick=()=>{$$('.filter').forEach(x=>x.classList.remove('active'));b.classList.add('active');$$('.product').forEach(p=>p.style.display=b.dataset.filter==='all'||p.dataset.cat===b.dataset.filter?'':'none')});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.12});$$('.reveal').forEach(x=>io.observe(x));
+</script>
+</body>
+</html>
